@@ -1,0 +1,29 @@
+{
+  "name": "@aicore-labs/node-sdk",
+  "version": "0.1.0",
+  "description": "as-ext v1 Node.js process SDK: stdio NDJSON JSON-RPC server for Agent Studio extension processes",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.test.json",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.12"
+  }
+}
